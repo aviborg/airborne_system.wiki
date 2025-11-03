@@ -31,12 +31,11 @@ Hence — the SCI is basically a **human-readable rendering** of the manifest + 
 | # | Item Type    | Repository Path                                             | GitLab URL                                                                                               | Revision | Description             |
 | - | ------------ | ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------- | ----------------------- |
 | 1 | System Build | `airborne_system/system/build`                              | [build.git](https://gitlab.com/airborne_system/system/build)                                          | v2.3.0   | System build scripts    |
-| 2 | Subunit SW   | `airborne_system/subunits/flight_control/flight_control_sw` | [flight_control_sw.git](https://gitlab.com/airborne_system/subunits/flight_control/flight_control_sw)(https://gitlab.com/airborne_system/subunits/flight_control/flight_control_sw) | v1.8.5   | Flight control software |
-| 3 | Shared Lib   | `airborne_system/shared/math_lib`                           | [math_lib.git](https://gitlab.com/airborne_system/shared/math_lib)(https://gitlab.com/airborne_system/shared/math_lib)                                    | v2.1.4   | Common math library     |
+| 2 | Subunit SW   | `airborne_system/subunits/flight_control/flight_control_sw` | [flight_control_sw.git](https://gitlab.com/airborne_system/subunits/flight_control/flight_control_sw) | v1.8.5   | Flight control software |
+| 3 | Shared Lib   | `airborne_system/shared/math_lib`                           | [math_lib.git](https://gitlab.com/airborne_system/shared/math_lib)                                    | v2.1.4   | Common math library     |
 | … | …            | …                                                           | …                                                                                                        | …        | …                       |
 
 Header:
-
 ```
 Software Configuration Index
 Airborne System Baseline v2.3.0
@@ -166,10 +165,3 @@ When you tag a manifest release (e.g. `v2.3.0`), CI automatically:
 3. GitLab CI builds, runs verification, and generates SCI
 4. Release artifacts (`SCI.md`, test reports, binaries) are attached to the **manifest GitLab Release**
 5. SCI + build logs + test evidence are archived for certification package
-
----
-
-Would you like me to extend this to also:
-
-* **Pull repository descriptions and last commit info** automatically from the GitLab API (to fill in the “Description” column in the SCI)?
-  That makes it a *self-documenting baseline register* — very useful during SOI-2 and SOI-4 audits.
