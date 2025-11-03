@@ -30,9 +30,9 @@ Hence — the SCI is basically a **human-readable rendering** of the manifest + 
 
 | # | Item Type    | Repository Path                                             | GitLab URL                                                                                               | Revision | Description             |
 | - | ------------ | ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------- | ----------------------- |
-| 1 | System Build | `airborne_system/system/build`                              | [[🔗 build.git](https://gitlab.com/airborne_system/system/build)](https://gitlab.com/airborne_system/system/build)                                          | v2.3.0   | System build scripts    |
-| 2 | Subunit SW   | `airborne_system/subunits/flight_control/flight_control_sw` | [[🔗 flight_control_sw.git](https://gitlab.com/airborne_system/subunits/flight_control/flight_control_sw)](https://gitlab.com/airborne_system/subunits/flight_control/flight_control_sw) | v1.8.5   | Flight control software |
-| 3 | Shared Lib   | `airborne_system/shared/math_lib`                           | [[🔗 math_lib.git](https://gitlab.com/airborne_system/shared/math_lib)](https://gitlab.com/airborne_system/shared/math_lib)                                    | v2.1.4   | Common math library     |
+| 1 | System Build | `airborne_system/system/build`                              | [build.git](https://gitlab.com/airborne_system/system/build)                                          | v2.3.0   | System build scripts    |
+| 2 | Subunit SW   | `airborne_system/subunits/flight_control/flight_control_sw` | [flight_control_sw.git](https://gitlab.com/airborne_system/subunits/flight_control/flight_control_sw)(https://gitlab.com/airborne_system/subunits/flight_control/flight_control_sw) | v1.8.5   | Flight control software |
+| 3 | Shared Lib   | `airborne_system/shared/math_lib`                           | [math_lib.git](https://gitlab.com/airborne_system/shared/math_lib)(https://gitlab.com/airborne_system/shared/math_lib)                                    | v2.1.4   | Common math library     |
 | … | …            | …                                                           | …                                                                                                        | …        | …                       |
 
 Header:
