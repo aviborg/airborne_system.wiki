@@ -1,6 +1,6 @@
 
 
-## 🧩 1. DO-178C: What the SCI is
+## 1. DO-178C: What the SCI is
 
 Under **DO-178C §7.2.2**, the **Software Configuration Index (SCI)** must identify:
 
@@ -13,7 +13,7 @@ In short:
 
 ---
 
-## 📦 2. How it fits into your GitLab setup
+## 2. How it fits into your GitLab setup
 
 | Source                           | Role in SCI                                           |
 | -------------------------------- | ----------------------------------------------------- |
@@ -26,7 +26,7 @@ Hence — the SCI is basically a **human-readable rendering** of the manifest + 
 
 ---
 
-## ⚙️ 3. Desired Output Example (SCI v2.3.0)
+## 3. Desired Output Example (SCI v2.3.0)
 
 | # | Item Type    | Repository Path                                             | GitLab URL                                                                                               | Revision | Description             |
 | - | ------------ | ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------- | ----------------------- |
@@ -45,7 +45,7 @@ Generated automatically from repo manifest
 
 ---
 
-## 🧰 4. Python Script: `generate_sci_from_manifest.py`
+## 4. Python Script: `generate_sci_from_manifest.py`
 
 This parses the `default.xml` from your manifest repo and emits either **Markdown**, **CSV**, or **PDF**.
 
@@ -115,7 +115,7 @@ if __name__ == "__main__":
 
 ---
 
-## ⚙️ 5. Integrating into GitLab CI
+## 5. Integrating into GitLab CI
 
 In `airborne_system/system/manifest/.gitlab-ci.yml`:
 
@@ -148,7 +148,7 @@ When you tag a manifest release (e.g. `v2.3.0`), CI automatically:
 
 ---
 
-## 📄 6. The SCI Becomes a DO-178C Evidence Artifact
+## 6. The SCI Becomes a DO-178C Evidence Artifact
 
 | DO-178C Objective                      | How It’s Met                                                          |
 | -------------------------------------- | --------------------------------------------------------------------- |
@@ -159,7 +159,7 @@ When you tag a manifest release (e.g. `v2.3.0`), CI automatically:
 
 ---
 
-## 🔗 7. Typical Certification Flow Summary
+## 7. Typical Certification Flow Summary
 
 1. Subunit repositories tag their releases (`vX.Y.Z`)
 2. Integration engineer updates manifest → commit → tag `v2.3.0`
